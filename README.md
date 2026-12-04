@@ -11,6 +11,17 @@ A two-player Texas Hold'em-style poker game prototype developed as university co
 - Custom card, card-back and chip graphics created by the author.
 - Graphical Unity UI with player balances, game status and round controls.
 
+## Gameplay screenshots
+
+### Starting a round
+![Starting a new round](Sceenshots/gameplay.png)
+
+### Showdown
+![Winning a hand at showdown](Sceenshots/showdown.png)
+
+### Opponent folds
+![Winning after the opponent folds](Sceenshots/gameplay1.png)
+
 ## Running
 1. Open the project folder in Unity Hub using Unity 6000.4.0f1 (Unity 6.4).
 2. Allow Unity to restore the packages listed in `Packages/manifest.json`.
